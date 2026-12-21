@@ -1,4 +1,4 @@
-# Session bridge (`@local/dsh-session-bridge`)
+# Session bridge (`dsh-session-bridge`)
 
 Provides two host tools for cross-session orchestration:
 
