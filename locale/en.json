@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session bridge",
+    "description": "Inject messages into another existing DSH session and list recent sessions.",
+    "detail": "docs/DETAIL.md"
+  }
+}
